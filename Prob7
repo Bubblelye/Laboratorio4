@@ -1,0 +1,7 @@
+def rango(R):
+    return {b for (a, b) in R}
+
+R_ejemplo = {(1, 'A'), (2, 'B'), (2, 'C'), (5, 'A')}
+
+print("El rango es:")
+print(rango(R_ejemplo))

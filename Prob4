@@ -1,0 +1,16 @@
+import itertools
+
+def verf_rel(X, Y, W):
+
+    producto_cartesiano = set(itertools.product(Y, W))
+    
+    return X.issubset(producto_cartesiano)
+
+Y = {1, 2}
+W = {'a', 'b'}
+
+X1 = {(1, 'a'), (2, 'b')}
+print(f"¿X1 es relación? {verf_rel(X1, Y, W)}")  
+
+X2 = {(1, 'a'), (3, 'a')}
+print(f"¿X2 es relación? {verf_rel(X2, Y, W)}")  

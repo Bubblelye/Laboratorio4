@@ -1,0 +1,7 @@
+def dominio(R):
+    return {a for (a, b) in R}
+
+R_ejemplo = {(1, 'A'), (2, 'B'), (2, 'C'), (5, 'A')}
+
+print("El dominio es:")
+print(dominio(R_ejemplo))

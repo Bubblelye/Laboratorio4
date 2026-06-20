@@ -1,0 +1,8 @@
+def relativo(R, x):
+    return {b for (a, b) in R if a == x}
+
+R_ejemplo = {(1, 'A'), (2, 'B'), (2, 'C'), (5, 'A')}
+elemento_x = 2
+
+print("El conjunto relativo es:")
+print(relativo(R_ejemplo, elemento_x))

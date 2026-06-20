@@ -1,0 +1,13 @@
+import itertools
+
+def prod_cart(conjunto1, conjunto2):
+    return set(itertools.product(conjunto1, conjunto2))
+
+A = {1, 2, 3, 4, 5, 6, 7}
+
+B = {'a', 'b'}
+
+resultado = prod_cart(A, B)
+
+print("Producto cartesiano de A y B:")
+print(resultado)

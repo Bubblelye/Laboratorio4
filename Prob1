@@ -1,0 +1,21 @@
+# a)
+tupla_a = (1, 2)
+
+# b)
+tupla_b = ("metal", "hierro")
+
+# c)
+tupla_c = ("arbol", "hojas", 7)
+
+# d)
+tupla_d = (5**0.5, 4**3)   # √5 y 4³
+
+# e)
+tupla_e = ("%", "$")
+
+# Imprimir
+print(tupla_a)
+print(tupla_b)
+print(tupla_c)
+print(tupla_d)
+print(tupla_e)

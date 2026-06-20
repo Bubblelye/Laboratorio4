@@ -1,0 +1,11 @@
+def verf_tup(tup1, tup2):
+    if tup1 == tup2:
+        return True
+    else:
+        return False
+    
+print(verf_tup((1, 2), (1, 2)))
+
+print(verf_tup((1, 2), (2, 1)))
+
+print(verf_tup(('a', 'b'), ('a', 'b')))
